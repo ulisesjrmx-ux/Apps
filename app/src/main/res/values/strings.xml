@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Invicto</string>
+    <string name="accessibility_service_label">Escudo Invicto (Bloqueo Total)</string>
+    <string name="accessibility_service_description">Detecta y bloquea al instante páginas para adultos, búsquedas explícitas, pestañas de incógnito y el desbloqueo impulsivo de la protección para mantener tu racha intacta.</string>
+
+    <string name="nav_home">Racha</string>
+    <string name="nav_calendar">Calendario</string>
+    <string name="nav_shield">Escudo</string>
+    <string name="nav_settings">Control</string>
+
+    <string name="shield_active_title">Escudo de Accesibilidad Activo</string>
+    <string name="shield_active_desc">Protección en tiempo real vigilando navegadores y apps.</string>
+    <string name="shield_inactive_title">Escudo Desactivado</string>
+    <string name="shield_inactive_desc">Activa el servicio de accesibilidad para bloquear contenido adulto al instante.</string>
+    <string name="action_activate_accessibility">Activar Accesibilidad</string>
+
+    <string name="panic_button_label">Botón SOS</string>
+    <string name="panic_button_subtitle">¿Sientes un impulso? Respira aquí</string>
+    <string name="checkin_button_label">Registrar Hoy</string>
+
+    <string name="intervention_title">Contenido Bloqueado</string>
+    <string name="intervention_subtitle">Tu escudo te protegió a tiempo. Tu racha sigue viva.</string>
+    <string name="intervention_back_safe">Volver a salvo</string>
+    <string name="intervention_breathe_prompt">Inhala 4s · Sostén 4s · Exhala 4s</string>
+</resources>

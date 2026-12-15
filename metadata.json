@@ -1,0 +1,6 @@
+{
+  "name": "Invicto",
+  "description": "App personal para evitar pornografía con bloqueo por accesibilidad y calendario de racha.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
